@@ -20,11 +20,9 @@
       <Item identifier="surgeonclothes" equip="true" outfit="true" />
       <Item identifier="surgicalmask" equip="true" />
       <Item identifier="headset" equip="true" showpreview="false" />
-      
       <Item identifier="healthscanner" />
       <Item identifier="bloodanalyzer" />
       <!-- surgery kit -->
-      <!-- <Item identifier="" /> -->
       <Item identifier="surgeryKit">
         <Item identifier="suture" />
         <Item identifier="suture" />
