@@ -20,14 +20,12 @@
       <Item identifier="surgeonclothes" equip="true" outfit="true" />
       <Item identifier="surgicalmask" equip="true" />
       <Item identifier="headset" equip="true" showpreview="false" />
+      
       <Item identifier="healthscanner" />
       <Item identifier="bloodanalyzer" />
       <!-- surgery kit -->
-      <!--<Item identifier="surgerytoolbox">
-        <Item identifier="advscalpel" />
-        <Item identifier="advhemostat" />
-        <Item identifier="advretractors" />
-        <Item identifier="tweezers" />
+      <!-- <Item identifier="" /> -->
+      <Item identifier="surgeryKit">
         <Item identifier="suture" />
         <Item identifier="suture" />
         <Item identifier="suture" />
@@ -37,33 +35,46 @@
         <Item identifier="suture" />
         <Item identifier="suture" />
         <Item identifier="drainage" />
-        <Item identifier="endovascballoon" />
-        <Item identifier="medstent" />
-        <Item identifier="organscalpel_kidneys" />
-        <Item identifier="organscalpel_liver" />
-        <Item identifier="organscalpel_lungs" />
-        <Item identifier="organscalpel_heart" />
-      </Item>-->
-      <!-- surgery tools and treatments kit -->
-      <!--<Item identifier="medtoolbox">
-        <Item identifier="defibrillator" />
-        <Item identifier="bvm" />
+      </Item>
+      <!--  treatments kit -->
+      <Item identifier="medtoolbox">
         <Item identifier="autocpr" />
         <Item identifier="antidama1" />
         <Item identifier="antidama1" />
         <Item identifier="antidama1" />
         <Item identifier="antidama1" />
-        <Item identifier="traumashears" />
-      </Item>-->
+        <Item identifier="antidama1" />
+        <Item identifier="antidama1" />
+        <Item identifier="antidama1" />
+        <Item identifier="antidama1" />
+        <Item identifier="antibleeding1" />
+        <Item identifier="antibleeding1" />
+        <Item identifier="antibleeding1" />
+        <Item identifier="antibleeding1" />
+        <Item identifier="antibleeding1" />
+        <Item identifier="antibleeding1" />
+        <Item identifier="antibleeding1" />
+        <Item identifier="antibleeding1" />
+        <Item identifier="antibloodloss1" />
+        <Item identifier="antibloodloss1" />
+        <Item identifier="antibloodloss1" />
+        <Item identifier="antibloodloss1" />
+        <Item identifier="antibloodloss1" />
+        <Item identifier="antibloodloss1" />
+        <Item identifier="antibloodloss1" />
+        <Item identifier="antibloodloss1" />
+        <Item identifier="tourniquet" />
+        <Item identifier="needle" />
+      </Item>
       <!-- bone surgery kit -->
-      <!--<Item identifier="medtoolbox">
-        <Item identifier="surgicaldrill" />
-        <Item identifier="surgerysaw" />
+      <Item identifier="medtoolbox">
         <Item identifier="osteosynthesisimplants" />
         <Item identifier="spinalimplant" />
-        <Item identifier="immunosuppressant" />
-        <Item identifier="immunosuppressant" />
-      </Item>-->
+        <Item identifier="ointment" />
+        <Item identifier="ointment" />
+        <Item identifier="ointment" />
+        <Item identifier="ointment" />
+      </Item>
       <PreviewSprites dims="120,109">
         <sprite texture="Content/Items/Jobgear/Medic/medic_torso_[GENDER]_1.png" sourcerect="2,38,120,109" offset="0,0" />
         <sprite texture="Content/Items/Jobgear/Medic/medic_torso_[GENDER]_1.png" sourcerect="121,0,76,80" offset="-20,15" />
